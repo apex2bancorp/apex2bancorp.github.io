@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Apex2BankCorp | Global Banking Excellence</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: "Segoe UI", sans-serif;
+    }
+
+    body{
+        background:#f5f7fb;
+        color:#222;
+        line-height:1.6;
+    }
+
+    header{
+        background:linear-gradient(135deg,#041c3b,#0b4ea2);
+        color:white;
+        padding:20px 8%;
+        position:sticky;
+        top:0;
+        z-index:1000;
+    }
+
+    nav{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+    }
+
+    .logo{
+        font-size:1.8rem;
+        font-weight:700;
+        letter-spacing:1px;
+    }
+
+    .nav-links{
+        display:flex;
+        gap:25px;
+        list-style:none;
+    }
+
+    .nav-links a{
+        color:white;
+        text-decoration:none;
+        font-weight:500;
+    }
+
+    .hero{
+        min-height:90vh;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        text-align:center;
+        color:white;
+        background:
+            linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+            url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80');
+        background-size:cover;
+        background-position:center;
+        padding:40px;
+    }
+
+    .hero h1{
+        font-size:4rem;
+        margin-bottom:20px;
+    }
+
+    .hero p{
+        max-width:900px;
+        margin:auto;
+        font-size:1.2rem;
+    }
+
+    .btn{
+        display:inline-block;
+        margin-top:30px;
+        padding:14px 32px;
+        background:#f5b400;
+        color:#111;
+        text-decoration:none;
+        border-radius:30px;
+        font-weight:700;
+    }
+
+    section{
+        padding:80px 8%;
+    }
+
+    .section-title{
+        text-align:center;
+        margin-bottom:50px;
+    }
+
+    .section-title h2{
+        font-size:2.5rem;
+        color:#083d85;
+    }
+
+    .stats{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+        gap:25px;
+    }
+
+    .stat-card{
+        background:white;
+        padding:30px;
+        border-radius:16px;
+        text-align:center;
+        box-shadow:0 8px 20px rgba(0,0,0,.08);
+    }
+
+    .stat-card h3{
+        font-size:2rem;
+        color:#0b4ea2;
+    }
+
+    .services{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+        gap:25px;
+    }
+
+    .service{
+        background:white;
+        border-radius:16px;
+        padding:30px;
+        box-shadow:0 8px 20px rgba(0,0,0,.08);
+    }
+
+    .service h3{
+        color:#083d85;
+        margin-bottom:10px;
+    }
+
+    .about{
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:40px;
+        align-items:center;
+    }
+
+    .about img{
+        width:100%;
+        border-radius:18px;
+    }
+
+    .contact{
+        background:#083d85;
+        color:white;
+        border-radius:20px;
+        text-align:center;
+        padding:60px;
+    }
+
+    footer{
+        background:#041c3b;
+        color:white;
+        text-align:center;
+        padding:25px;
+    }
+
+    @media(max-width:900px){
+
+        .hero h1{
+            font-size:2.8rem;
+        }
+
+        .about{
+            grid-template-columns:1fr;
+        }
+
+        .nav-links{
+            display:none;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">Apex2BankCorp</div>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#global">Global Reach</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Global Banking. Trusted Excellence.</h1>
+
+        <p>
+            Apex2BankCorp is presented as a leading international financial institution
+            serving clients across the globe. With a strong presence throughout the
+            Middle East and operations spanning dozens of markets, the bank delivers
+            innovative banking, wealth management, investment, and corporate finance solutions.
+        </p>
+
+        <a href="#services" class="btn">Explore Services</a>
+    </div>
+</section>
+
+<section id="global">
+    <div class="section-title">
+        <h2>Global Presence</h2>
+        <p>Connecting businesses, investors, and individuals worldwide.</p>
+    </div>
+
+    <div class="stats">
+        <div class="stat-card">
+            <h3>95+</h3>
+            <p>Countries Served</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>1,500+</h3>
+            <p>Global Branches</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>50M+</h3>
+            <p>Clients Worldwide</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>24/7</h3>
+            <p>Digital Banking Access</p>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="section-title">
+        <h2>About Apex2BankCorp</h2>
+    </div>
+
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80" alt="Bank Headquarters">
+
+        <div>
+            <h3 style="color:#083d85; margin-bottom:15px;">
+                Banking Leadership Across Continents
+            </h3>
+
+            <p>
+                Apex2BankCorp has built its reputation through decades of financial
+                innovation, customer trust, and global connectivity. The institution
+                supports multinational corporations, entrepreneurs, governments,
+                investors, and private clients through a comprehensive portfolio
+                of banking solutions.
+            </p>
+
+            <br>
+
+            <p>
+                By combining advanced digital infrastructure with personalized
+                relationship banking, Apex2BankCorp aims to provide secure,
+                efficient, and future-ready financial services for a rapidly
+                evolving global economy.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <div class="section-title">
+        <h2>Our Services</h2>
+    </div>
+
+    <div class="services">
+
+        <div class="service">
+            <h3>Retail Banking</h3>
+            <p>
+                Savings accounts, premium banking, credit facilities,
+                and digital banking experiences designed for individuals.
+            </p>
+        </div>
+
+        <div class="service">
+            <h3>Corporate Banking</h3>
+            <p>
+                Financial solutions for enterprises, trade finance,
+                treasury management, and business growth strategies.
+            </p>
+        </div>
+
+        <div class="service">
+            <h3>Investment Banking</h3>
+            <p>
+                Capital raising, mergers & acquisitions advisory,
+                structured finance, and institutional investment services.
+            </p>
+        </div>
+
+        <div class="service">
+            <h3>Private Wealth</h3>
+            <p>
+                Tailored wealth management, portfolio planning,
+                and global investment opportunities.
+            </p>
+        </div>
+
+        <div class="service">
+            <h3>Global Payments</h3>
+            <p>
+                Secure international transfers, multi-currency accounts,
+                and cross-border transaction services.
+            </p>
+        </div>
+
+        <div class="service">
+            <h3>Digital Banking</h3>
+            <p>
+                AI-powered banking tools, mobile applications,
+                and next-generation financial technology solutions.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="contact" id="contact">
+        <h2>Bank With Confidence</h2>
+
+        <p style="margin-top:15px;">
+            Discover a world of banking designed for individuals,
+            enterprises, and global investors.
+        </p>
+
+        <a href="#" class="btn">Open an Account</a>
+    </div>
+</section>
+
+<footer>
+    <p>
+        © 2026 Apex2BankCorp. All Rights Reserved.
+    </p>
+</footer>
+
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+        link.addEventListener('click', function(e){
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href'))
+                .scrollIntoView({
+                    behavior:'smooth'
+                });
+        });
+    });
+</script>
+
+</body>
+</html>
